@@ -40,7 +40,3 @@ Este repositorio contiene el flujo completo de Data science:
 
 ## 👀 A considerar
 Para la reproducibilidad, después de descargar los archivos cambiar el setwd del script de R a la carpeta de su preferencia.
-
-## 👨‍💻 Autor
-**Ulises Rodas**
-* Sociólogo (UNMSM) & estudiante de Ciencia de datos.
