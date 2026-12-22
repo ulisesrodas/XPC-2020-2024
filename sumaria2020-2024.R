@@ -3,8 +3,12 @@
 ################################################################################
 
 # CONFIGURACIÓN INICIAL
-setwd("C:/Users/alnil/Escritorio/Mis Documentos/Cursos/Diplomado_PUCP/R/Intermedio")
-
+# En lugar de setwd(), usamos el paquete {here}: detecta automáticamente la raíz
+# del proyecto (la carpeta que contiene .git), así el script funciona igual en
+# Windows, Mac o Linux sin cambiar rutas. Los archivos sumaria2020.csv,
+# sumaria2022.csv y sumaria2024.csv deben estar en la raíz del repositorio.
+# install.packages("here") # Solo la primera vez
+library(here)
 library(rio)
 library(tidyverse)
 library(stringr) # Necesario para str_pad
@@ -21,7 +25,7 @@ procesar_sumaria <- function(año_input) {
 nombre_archivo <- paste0("sumaria", año_input, ".csv")
 
 # Importamos
-base <- import(nombre_archivo, encoding = "Latin-1")
+base <- import(here(nombre_archivo), encoding = "Latin-1")
   
 # 2. SELECCIÓN Y LIMPIEZA
 base_clean <- base |>
@@ -96,7 +100,7 @@ df_final_consolidado <- map_dfr(año_a_procesar, procesar_sumaria)
 View(df_final_consolidado)
 
 # Un solo archivo CSV (Recomendado para Shiny):
-write.csv(df_final_consolidado, "CONSOLIDADOXPC_2020_2024.csv", row.names = FALSE)
+write.csv(df_final_consolidado, here("CONSOLIDADOXPC_2020_2024.csv"), row.names = FALSE)
 
 # Si se necesitan los archivos separados, se puede filtrar y guardar:
 # write.csv(filter(df_final_consolidado, año == 2020), "DPTO_XPC2020.csv", row.names = FALSE)

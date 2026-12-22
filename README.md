@@ -39,4 +39,4 @@ Este repositorio contiene el flujo completo de Data science:
 | `CONSOLIDADOXPC_2020_2024.csv` | **Data procesada:** Base de datos final lista para el consumo del dashboard. |
 
 ## 👀 A considerar
-Para la reproducibilidad, después de descargar los archivos cambiar el setwd del script de R a la carpeta de su preferencia.
+Para la reproducibilidad, el script usa el paquete [`here`](https://here.r-lib.org/) en lugar de `setwd()`, por lo que no es necesario cambiar ninguna ruta. Basta con colocar los archivos descargados (`sumaria2020.csv`, `sumaria2022.csv` y `sumaria2024.csv`) en la raíz del repositorio y ejecutar el script.
