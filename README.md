@@ -2,7 +2,7 @@
 
 Este proyecto presenta un análisis exploratorio sobre la recuperación económica de los departamentos del Perú en el periodo post-pandemia. Utilizando microdatos de la **Encuesta Nacional de Hogares (ENAHO)**, se visualizan las tendencias de **Ingreso y Gasto per cápita** en un dashboard desplegado en Shinyapps:
 
-🚀 **[VER DASHBOARD INTERACTIVO](https://ulisesrodas.shinyapps.io/XPC-2020-2024/)**
+🚀 **[VER DASHBOARD INTERACTIVO](https://ulisesrodas-xpc-2020-2024.share.connect.posit.cloud)**
 
 ## 🔍 Principales Hallazgos
 Gracias a la visualización interactiva, se pudieron identificar patrones clave en la recuperación económica:
